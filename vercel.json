@@ -1,0 +1,19 @@
+{
+  "name": "junior-doctors-casebook",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm ci",
+  "framework": "nextjs",
+  "env": {
+    "BLOB_READ_WRITE_TOKEN": {
+      "description": "Vercel Blob storage token for file uploads",
+      "required": false
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/:path*"
+    }
+  ]
+}
