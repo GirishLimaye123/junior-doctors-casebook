@@ -99,7 +99,7 @@ export const cases = [
     summary: "A high fever, a wet cough, and something under the microscope.",
     videos: [
       { title: "Bacteria", source: "Amoeba Sisters", url: "https://www.youtube.com/watch?v=ORB866QSGv8", note: "Watch from the start to 5:06.", phase: "class" },
-      { title: "What happened in Noah's lungs", source: "Our own animation, 1 min 46 s", media: "animation", note: "Pause at each caption and explain it.", phase: "class", afterUnlock: true },
+      { title: "What happened in Noah's lungs", source: "Our own animation, 1 min 46 s", url: "https://www.youtube.com/watch?v=IU-AHKiANdU", note: "Pause at each caption and explain it.", phase: "class", afterUnlock: true },
       { title: "Why is pneumonia so dangerous?", source: "TED-Ed, about 4 min (bonus)", url: "https://www.ted.com/talks/eve_gaus_and_vanessa_ruiz_why_is_pneumonia_so_dangerous", phase: "bonus", afterUnlock: true },
       { title: "Video A · The accident that changed the world", source: "TED-Ed, about 5 min", url: "https://ed.ted.com/lessons/the-accident-that-changed-the-world-allison-ramsey-and-mary-staicu", note: "Teach us: what the scientist found, and how it became a medicine.", phase: "homework" },
       { title: "Video B · What causes antibiotic resistance?", source: "TED-Ed, about 5 min", url: "https://ed.ted.com/lessons/how-antibiotics-become-resistant-over-time-kevin-wu", note: "Teach us: how some bacteria survive antibiotics, and what we can do about it.", phase: "homework" },
